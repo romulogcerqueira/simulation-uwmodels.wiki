@@ -13,6 +13,16 @@ Installed the tools previously, now you are ready to to create your owner object
 First, we will make a simple OSG object. Second, we will add the object in the underwater scene, set position and direction in world file. The last step we will add some material properties to the object.
 
 ## 1. Create a OSG model
+To start, we will create the folder that will contain all object data.
+1. Go to folder where
+
+We will create a simple mesh with open source Blender editor.
+1. Open Blender editor, and remove the initial objects (light, camera and cube).
+TODO -> ADD IMAGE blender_000.png
+2. Go to bottom bar, press **Add -> Mesh -> Monkey**.
+TODO -> ADD IMAGE blender_001.png
+3. Press **n** to show edit object location and scale. Set location X,Y,Z -> 0,0,0, and the scale to 2 in XYZ dimensions.
+TODO -> ADD IMAGE blender_002.png
 
 ## 2. Add object in world file
 
