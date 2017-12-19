@@ -12,7 +12,7 @@ Before start the tutorial is needed install:
 Installed the tools previously, now you are ready to to create your owner object.
 First, we will make a simple OSG object. Second, we will add the object in the underwater scene, set position and direction in world file. The last step we will add some material properties to the object.
 
-## 1. Create a OSG model
+## 1. Create a SDF Content
 To start, we will create the folder that will contain all object data.
 1. Go into folder that ran `sonar_simulation-buildconf` and execute on terminal:
 
@@ -88,6 +88,7 @@ $ touch model.config model.sdf
     </model>
 </sdf>
 ```
+## 2. Create OSG model
 Once we create all the needed files to the simulation to detect the model, it is time to create the meshes.
 We will create a simple mesh with open source Blender editor.
 
@@ -100,7 +101,7 @@ TODO -> ADD IMAGE blender_001.png
 3. Press **n** to show object location and scale edit menu. Select the monkey head, after **set location X,Y,Z -> 0,0,0, and the scale to 2 in XYZ dimensions**.
 TODO -> ADD IMAGE blender_002.png
 
-## 2. Add object in world file
+## 3. Add object in world file
 
-## 3. Add propertie
+## 4. Add propertie
 
