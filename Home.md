@@ -14,7 +14,17 @@ First, we will make a simple OSG object. Second, we will add the object in the u
 
 ## 1. Create a OSG model
 To start, we will create the folder that will contain all object data.
-1. Go to folder where
+1. Go into folder that ran `sonar_simulation-buildconf` and execute on terminal:
+
+`$ cd simulation/uwmodels/sdf`
+
+2. The folder _sdf_ must contain a folder with the object name. Here we will create a folder called **monkey**.
+
+`$ mkdir monkey`
+
+3. In _monkey_ folder we will create two files: **model.config and model.sdf**. The model.config file has information about the author, object name, sdf version and object description. The model.sdf has the geometric and phisicy information about the object, like the geometric mesh, collision mesh, intertia, mass etc. To create these files should execute the follow commands:
+
+
 
 We will create a simple mesh with open source Blender editor.
 1. Open Blender editor, and remove the initial objects (light, camera and cube).
