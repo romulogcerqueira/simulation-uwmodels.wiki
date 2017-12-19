@@ -1,5 +1,5 @@
 # Welcome to the simulation-uwmodels wiki!
-In these wiki, we will show how to add OSG objects in the underwater scene, and how to configure, positiony and modify model properties to get differents behavior on sonar simulator.
+In these wiki, we will show how to add OSG objects in the underwater scene, and how to configure, position and modify model properties to get differents behaviors on sonar simulator.
 
 **The tutorial was developed on UBUNTU 16.04.**
 
@@ -22,15 +22,81 @@ To start, we will create the folder that will contain all object data.
 
 `$ mkdir monkey`
 
-3. In _monkey_ folder we will create two files: **model.config and model.sdf**. The model.config file has information about the author, object name, sdf version and object description. The model.sdf has the geometric and phisicy information about the object, like the geometric mesh, collision mesh, intertia, mass etc. To create these files should execute the follow commands:
+3. In _monkey_ folder we will create two files: **model.config** and **model.sdf**. The model.config file has information about the author, object name, sdf version and object description. The model.sdf has the geometric and physic information about the object, like the geometric mesh, collision mesh, inertia, mass etc. To create these files should execute the follow commands:
 
+```shell
+$ cd monkey
+$ touch model.config model.sdf
+```
 
+4. Now, we need to edit the files and this task can be done with any editor. It is just necessary fill with the follow content :
+ * model.config
 
+```xml
+ <?xml version="1.0"?>
+ <model>
+   <name>monkey</name>
+   <version>1.0</version>
+   <sdf version='1.4'>model.sdf</sdf>
+
+   <author>
+     <name>Tiago Trocoli</name>
+     <email>trocolit2@gmail.com</email>
+   </author>
+
+   <description>
+     Monkey head
+   </description>
+ </model>
+```
+* model.sdf
+
+```xml
+<?xml version="1.0"?>
+<sdf version="1.4">
+    <model name="monkey">
+        <pose>0 0 0 0 0 0</pose>
+        <static>true</static>
+        <link name="monkey_body">
+            <visual name="visual">
+                <geometry>
+                    <mesh>
+                        <uri>model://monkey/visual.osgb</uri>
+                    </mesh>
+                </geometry>
+            </visual>
+            <collision name="collision">
+                <geometry>
+                    <mesh>
+                        <uri>model://monkey/collision.stl</uri>
+                    </mesh>
+                </geometry>
+            </collision>
+            <inertial>
+                <pose>0 0 -1 0 0 0</pose>
+                <inertia>
+                    <ixx>0.0</ixx>
+                    <ixy>0</ixy>
+                    <ixz>0.0</ixz>
+                    <iyy>0.0</iyy>
+                    <iyz>0</iyz>
+                    <izz>0.0</izz>
+                </inertia>
+                <mass>1.0</mass>
+            </inertial>
+        </link>
+    </model>
+</sdf>
+```
+Once we create all the needed files to the simulation to detect the model, it is time to create the meshes.
 We will create a simple mesh with open source Blender editor.
+
 1. Open Blender editor, and remove the initial objects (light, camera and cube).
 TODO -> ADD IMAGE blender_000.png
+
 2. Go to bottom bar, press **Add -> Mesh -> Monkey**.
 TODO -> ADD IMAGE blender_001.png
+
 3. Press **n** to show object location and scale edit menu. Select the monkey head, after **set location X,Y,Z -> 0,0,0, and the scale to 2 in XYZ dimensions**.
 TODO -> ADD IMAGE blender_002.png
 
