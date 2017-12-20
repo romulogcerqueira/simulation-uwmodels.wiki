@@ -101,6 +101,10 @@ TODO -> ADD IMAGE blender_001.png
 3. Press **n** to show object location and scale edit menu. Select the monkey head, after **set location X,Y,Z -> 0,0,0, and the scale to 2 in XYZ dimensions**.
 TODO -> ADD IMAGE blender_002.png
 
+3. Save the blender project in _monkey_ folder. Export the model as **obj** model and name as **visual.obj**. And than export the model as **stl** model and name as **collision.stl**.
+TODO -> ADD IMAGE blender_002.png
+
+
 ## 3. Add object in world file
 
 ## 4. Add propertie
