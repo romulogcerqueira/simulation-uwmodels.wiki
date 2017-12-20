@@ -6,7 +6,7 @@ In these wiki, we will show how to add OSG objects in the underwater scene, and 
 Before start the tutorial is needed install:
 1. Full Sonar Simulation |
 `TODO: command to install simulation`
-2. Blender 3D editor | 
+2. Blender 3D editor |
 `apt install blender`
 
 Installed the tools previously, now you are ready to to create your owner object.
@@ -115,8 +115,8 @@ Next, run the command to open visual.osgb in OSG viewer, and you must see a whit
 $ osgviewer visual.osgb
 ```
 
-
 ## 3. Add object in world file
 
-## 4. Add propertie
+Finished the process to create the model, it is required fill a file which contain the pose about each object in the scene. To assemble the scene, every object must to be setted at the world file.
 
+## 4. Add propertie
