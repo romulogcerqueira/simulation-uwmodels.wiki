@@ -101,8 +101,19 @@ TODO -> ADD IMAGE blender_001.png
 3. Press **n** to show object location and scale edit menu. Select the monkey head, after **set location X,Y,Z -> 0,0,0, and the scale to 2 in XYZ dimensions**.
 TODO -> ADD IMAGE blender_002.png
 
-4. Save the blender project in _monkey_ folder. Export the model as **obj** file and give the name **visual.obj**. And than export the model as **stl** file and give the name **collision.stl**.
+4. Save the blender project in _monkey_ folder. Export the model as **obj** file and give the name **visual.obj**. And then export the model as **stl** file and give the name **collision.stl**.
 TODO -> ADD IMAGE blender_003.png
+
+5. We will convert the obj file to osg. Come back to terminal and go to monkey folder. Run the follow command:
+
+```shell
+$ osgconv visual.obj visual.osgb
+```
+Next, run the command to open visual.osgb in OSG viewer, and you must see a white monkey head:
+
+```shell
+$ osgviewer visual.osgb
+```
 
 
 ## 3. Add object in world file
