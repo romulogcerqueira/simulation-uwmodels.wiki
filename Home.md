@@ -117,6 +117,58 @@ $ osgviewer visual.osgb
 
 ## 3. Add object in world file
 
-Finished the process to create the model, it is required fill a file which contain the pose about each object in the scene. To assemble the scene, every object must to be setted at the world file.
+Finished the process to create the model, it is required fill a file which contain the pose about each object in the scene. To assemble the scene, every object must to be setted at the world file. Here we will set two monkey models.
+
+1. The world file can be found in folder `uwmodels\scenes\scenes`. So we need to go to this folder:
+```shell
+$ cd ../../scenes/
+```
+
+2. To do not change the original scene we will make a new scene. We need to create a folder that will contain the world file, and them need to have the same name, here called as _test_.
+```shell
+$ mkdir test
+$ cd test
+$ touch test.world
+```
+
+3. To create a new scene, it is required fill the _test.world_ file with object poses. In follow lines is showed how  the _test.world_ file should be filled, and to do the task you can use any text editor.
+```xml
+<?xml version="1.0" ?>
+<sdf version="1.6">
+    <world name="test">
+
+        <!-- Include the seafloor  -->
+        <include>
+            <uri>model://seafloor</uri>
+            <name>seafloor</name>
+            <!-- pose X Y Z R_X R_Y R_Z
+             | X Y Z -> world coordinates
+             | R_X R_Y R_Z -> rotation around axis in radian -->
+            <pose>0 0 -12.3 0 0 0</pose>
+        </include>
+
+        <!-- Include the monkey model as monkey_01 -->
+        <include>
+            <uri>model://monkey</uri>
+            <name>monkey_01</name>
+            <pose>0 2 -10 0 0 0</pose>
+        </include>
+
+        <!-- Include the monkey model as monkey_02 -->
+        <include>
+            <uri>model://monkey</uri>
+            <name>monkey_02</name>
+            <pose>0 -2 -10 0 0 0</pose>
+        </include>
+
+    </world>
+</sdf>
+```
+
+4. Run the simulation with the new scene:
+
+ `TODO -> include simulation command`
+
+
 
 ## 4. Add propertie
